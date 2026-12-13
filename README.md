@@ -7,8 +7,6 @@ Software Engineering student at the Polytechnic University of Setúbal, with han
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-barbosa-775012180)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:jpbarbosa.tech@gmail.com)
  
----
- 
 ## Currently
  
 - 🎓 Final year of the Software Engineering degree at the Polytechnic University of Setúbal
